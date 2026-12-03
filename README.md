@@ -80,3 +80,7 @@ No login is required. Completion progress and cached guide data are stored in th
 ## Disclaimer
 
 This is an unofficial fan project for fictional in-game safes only. Grand Theft Auto and related game assets belong to their respective rights holders. No claim is made that the guide is complete or that every code is correct. No open-source license has been specified in this repository; public visibility alone does not grant a license to redistribute its contents.
+
+## Watch Hunter
+
+Select the Watches tab to browse 29 reported luxury watch models out of 34. Search by model or location, open linked community guides and game maps, and mark watches collected. Progress is stored separately from safes. The `watches.json` database contains stable IDs, names, regions, clues and source/map links. Some entries currently have county-level information only; five models remain unlisted. The safe updater does not yet maintain this separate database.
