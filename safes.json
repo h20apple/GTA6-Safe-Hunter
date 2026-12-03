@@ -1,0 +1,368 @@
+{
+  "updated": "2026-12-03",
+  "history": [
+    "Initial guide snapshot; reports not independently tested."
+  ],
+  "safes": [
+    {
+      "id": 0,
+      "name": "Kingpin Bowling",
+      "area": "Port Gellhorn",
+      "code": "0300",
+      "status": "Reported",
+      "clue": "Office near lanes"
+    },
+    {
+      "id": 1,
+      "name": "Brooks Boatworks",
+      "area": "Port Gellhorn",
+      "code": "6823",
+      "status": "Reported",
+      "clue": "North docks warehouse"
+    },
+    {
+      "id": 2,
+      "name": "La Cascara Motel",
+      "area": "Port Gellhorn",
+      "code": "6969",
+      "status": "Reported",
+      "clue": "Upper floor"
+    },
+    {
+      "id": 3,
+      "name": "Nova Auto Junkyard",
+      "area": "Hamlet",
+      "code": "7777",
+      "status": "Reported",
+      "clue": "Office"
+    },
+    {
+      "id": 4,
+      "name": "Sunrise RV Park",
+      "area": "Grassrivers",
+      "code": "6769",
+      "status": "Reported",
+      "clue": "Dock building"
+    },
+    {
+      "id": 5,
+      "name": "Delights Cabaret",
+      "area": "Port Gellhorn",
+      "code": "2008",
+      "status": "Mission",
+      "clue": "Office"
+    },
+    {
+      "id": 6,
+      "name": "Farm Fix Meth Lab",
+      "area": "Belville",
+      "code": "2121",
+      "status": "Reported",
+      "clue": "Upstairs office"
+    },
+    {
+      "id": 7,
+      "name": "Thirsty Wolf",
+      "area": "Belville",
+      "code": "1982",
+      "status": "Reported",
+      "clue": "Biker hideout"
+    },
+    {
+      "id": 8,
+      "name": "Janjak’s Garage",
+      "area": "Vice City",
+      "code": "4444",
+      "status": "Reported",
+      "clue": "Fridge note"
+    },
+    {
+      "id": 9,
+      "name": "Sneaker apartment",
+      "area": "Vice City",
+      "code": "4124",
+      "status": "Reported",
+      "clue": "Upstairs"
+    },
+    {
+      "id": 10,
+      "name": "Casa Guardia",
+      "area": "Vice City",
+      "code": "1965",
+      "status": "Reported",
+      "clue": "Upper level"
+    },
+    {
+      "id": 11,
+      "name": "Saber Shipping Yard",
+      "area": "Vice City",
+      "code": "8046",
+      "status": "Reported",
+      "clue": "Little Cuba"
+    },
+    {
+      "id": 12,
+      "name": "Saber Shipping Facility",
+      "area": "Vice City",
+      "code": "1122",
+      "status": "Disputed",
+      "clue": "Check office map"
+    },
+    {
+      "id": 13,
+      "name": "Leonida Carrier Warehouse",
+      "area": "Vice City",
+      "code": "9256",
+      "status": "Reported",
+      "clue": "Balsero office"
+    },
+    {
+      "id": 14,
+      "name": "Chatfield Storage & Logistics",
+      "area": "Vice City",
+      "code": "5800",
+      "status": "Reported",
+      "clue": "Waxman Island"
+    },
+    {
+      "id": 15,
+      "name": "Watson Bay safehouse",
+      "area": "Watson Bay",
+      "code": "1819",
+      "status": "Reported",
+      "clue": "Exact room uncertain"
+    },
+    {
+      "id": 16,
+      "name": "Palmer Fishing Warehouse",
+      "area": "Watson Bay",
+      "code": "1886 / 1887",
+      "status": "Disputed",
+      "clue": "Bobcat Key"
+    },
+    {
+      "id": 17,
+      "name": "Black Eagle office",
+      "area": "Vice City",
+      "code": "031462",
+      "status": "Reported",
+      "clue": "Balsero"
+    },
+    {
+      "id": 18,
+      "name": "Cottonmouth Lake trailer",
+      "area": "Grassrivers",
+      "code": "44017",
+      "status": "Reported",
+      "clue": "Kitchen"
+    },
+    {
+      "id": 19,
+      "name": "Pelican Valley outpost",
+      "area": "Mariana County",
+      "code": "0072",
+      "status": "Reported",
+      "clue": "Gullet Marsh"
+    },
+    {
+      "id": 20,
+      "name": "Abandoned laundromat",
+      "area": "Belville / Vice City",
+      "code": "62412",
+      "status": "Disputed",
+      "clue": "District uncertain"
+    },
+    {
+      "id": 21,
+      "name": "Marbelle Hotel",
+      "area": "Vice City",
+      "code": "955214",
+      "status": "Disputed",
+      "clue": "District uncertain"
+    },
+    {
+      "id": 22,
+      "name": "Deserted house",
+      "area": "Emerald Springs",
+      "code": "23554",
+      "status": "Reported",
+      "clue": "Exact position uncertain"
+    },
+    {
+      "id": 23,
+      "name": "President Russo’s bunker",
+      "area": "Sharktooth Island",
+      "code": "2975",
+      "status": "Reported",
+      "clue": "Exact room uncertain"
+    },
+    {
+      "id": 24,
+      "name": "Pete’s hangar",
+      "area": "Sundown Airfield",
+      "code": "3718",
+      "status": "Mission",
+      "clue": "The Last Mile"
+    },
+    {
+      "id": 25,
+      "name": "Casa de Empeño",
+      "area": "Vice City",
+      "code": "1680",
+      "status": "Mission",
+      "clue": "Ocean Beach"
+    },
+    {
+      "id": 26,
+      "name": "Richardson Jewelry",
+      "area": "Vice City",
+      "code": "6815",
+      "status": "Mission",
+      "clue": "Downtown"
+    },
+    {
+      "id": 27,
+      "name": "Donovan Banks & Co.",
+      "area": "Peacock Bay",
+      "code": "0104",
+      "status": "Mission",
+      "clue": "Rear corridor"
+    },
+    {
+      "id": 28,
+      "name": "Legendary Custom Jewelry",
+      "area": "Vice City",
+      "code": "4207",
+      "status": "Reported",
+      "clue": "Mall Rats"
+    },
+    {
+      "id": 29,
+      "name": "Cigar Import Front",
+      "area": "Vice City",
+      "code": "1426",
+      "status": "Reported",
+      "clue": "Exact room uncertain"
+    },
+    {
+      "id": 30,
+      "name": "Mount Hailes Club",
+      "area": "Mount Hailes",
+      "code": "1818",
+      "status": "Reported",
+      "clue": "Certificates"
+    },
+    {
+      "id": 31,
+      "name": "Underwater safe",
+      "area": "Mile Zero Station",
+      "code": "80085",
+      "status": "Reported",
+      "clue": "West of station"
+    },
+    {
+      "id": 32,
+      "name": "Belpoint Shipwreck",
+      "area": "Coast",
+      "code": "731997 / 4242",
+      "status": "Disputed",
+      "clue": "Inside wreck"
+    },
+    {
+      "id": 33,
+      "name": "Covgari Jewellery",
+      "area": "Leonida",
+      "code": "0502",
+      "status": "Reported",
+      "clue": "Fixed status uncertain"
+    },
+    {
+      "id": 34,
+      "name": "Olympian Rental",
+      "area": "Leonida",
+      "code": "3101",
+      "status": "Reported",
+      "clue": "Fixed status uncertain"
+    },
+    {
+      "id": 35,
+      "name": "Uncle Jack’s Liquor",
+      "area": "Bayside",
+      "code": "",
+      "status": "Random",
+      "clue": "Find current clue"
+    },
+    {
+      "id": 36,
+      "name": "Payday Loans 24/7",
+      "area": "Leonida",
+      "code": "",
+      "status": "Random",
+      "clue": "Find current clue"
+    },
+    {
+      "id": 37,
+      "name": "Fleeca",
+      "area": "Vice City",
+      "code": "",
+      "status": "Random",
+      "clue": "Find current clue"
+    },
+    {
+      "id": 38,
+      "name": "Lombank",
+      "area": "Bayside",
+      "code": "",
+      "status": "Random",
+      "clue": "Find current clue"
+    },
+    {
+      "id": 39,
+      "name": "Avery Pawn",
+      "area": "Leonida",
+      "code": "",
+      "status": "Random",
+      "clue": "Find current clue"
+    },
+    {
+      "id": 40,
+      "name": "Ayoka",
+      "area": "Leonida",
+      "code": "",
+      "status": "Random",
+      "clue": "Find current clue"
+    },
+    {
+      "id": 41,
+      "name": "Victoria Lee",
+      "area": "Capri",
+      "code": "",
+      "status": "Random",
+      "clue": "Find current clue"
+    },
+    {
+      "id": 42,
+      "name": "White Sand",
+      "area": "Rockridge",
+      "code": "",
+      "status": "Random",
+      "clue": "Find current clue"
+    },
+    {
+      "id": 43,
+      "name": "Carter Mining Boathouse",
+      "area": "Countryside",
+      "code": "",
+      "status": "Random",
+      "clue": "Find current clue"
+    },
+    {
+      "id": 44,
+      "name": "Weed Grow",
+      "area": "Countryside",
+      "code": "",
+      "status": "Random",
+      "clue": "Find current clue"
+    }
+  ]
+}
