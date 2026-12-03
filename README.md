@@ -87,4 +87,4 @@ Select the Watches tab to browse 29 reported luxury watch models out of 34. Sear
 
 ## Interactive Map
 
-The Interactive Map tab offers external GTA VI community maps: GTA Culture's safe layer and GTABase's luxury watch layer. The app attempts to embed these maps and provides a full-page link if embedding is blocked. Map coverage, controls, accuracy and availability depend on the provider. External map progress is not synchronized with the app's local checklist. This is not a self-hosted map; no third-party map artwork or coordinates are copied into this repository.
+The Interactive Map tab uses the [IGN Leonida interactive map](https://www.ign.com/maps/gta-6/leonida). Use IGN's own filters for available collectible categories. The app attempts to embed the map and provides a direct link if embedding is blocked. Map availability, marker coverage and controls depend on IGN; progress is not synchronized with the app. No IGN map artwork or coordinates are copied into this repository. Embedding and live deployment have not been verified.
