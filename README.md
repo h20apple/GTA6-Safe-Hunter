@@ -84,3 +84,7 @@ This is an unofficial fan project for fictional in-game safes only. Grand Theft 
 ## Watch Hunter
 
 Select the Watches tab to browse 29 reported luxury watch models out of 34. Search by model or location, open linked community guides and game maps, and mark watches collected. Progress is stored separately from safes. The `watches.json` database contains stable IDs, names, regions, clues and source/map links. Some entries currently have county-level information only; five models remain unlisted. The safe updater does not yet maintain this separate database.
+
+## Interactive Map
+
+The Interactive Map tab offers external GTA VI community maps: GTA Culture's safe layer and GTABase's luxury watch layer. The app attempts to embed these maps and provides a full-page link if embedding is blocked. Map coverage, controls, accuracy and availability depend on the provider. External map progress is not synchronized with the app's local checklist. This is not a self-hosted map; no third-party map artwork or coordinates are copied into this repository.
