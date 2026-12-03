@@ -1,4 +1,4 @@
-# GTA VI Safe Hunter
+# Leonida Collectibles
 
 An unofficial, mobile-friendly companion guide for finding in-game safes, combinations and location clues in Grand Theft Auto VI.
 
