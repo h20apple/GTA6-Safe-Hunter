@@ -1,7 +1,8 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "history": [
-    "Initial guide snapshot; reports not independently tested."
+    "Initial guide snapshot; reports not independently tested.",
+    "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added."
   ],
   "safes": [
     {
@@ -10,7 +11,12 @@
       "area": "Port Gellhorn",
       "code": "0300",
       "status": "Reported",
-      "clue": "Office near lanes"
+      "clue": "Back office; combination on the Brooks Boatworks wall map.",
+      "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
+      "sources": [
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://gtagta.com/safe-codes/"
+      ]
     },
     {
       "id": 1,
@@ -18,7 +24,12 @@
       "area": "Port Gellhorn",
       "code": "6823",
       "status": "Reported",
-      "clue": "North docks warehouse"
+      "clue": "Warehouse safe; combination on the wall map in the separate office.",
+      "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
+      "sources": [
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://gtagta.com/safe-codes/"
+      ]
     },
     {
       "id": 2,
@@ -26,7 +37,12 @@
       "area": "Port Gellhorn",
       "code": "6969",
       "status": "Reported",
-      "clue": "Upper floor"
+      "clue": "Upper-floor lieutenant room; combination on the Brooks Boatworks wall map.",
+      "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
+      "sources": [
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://gtagta.com/safe-codes/"
+      ]
     },
     {
       "id": 3,
@@ -34,7 +50,12 @@
       "area": "Hamlet",
       "code": "7777",
       "status": "Reported",
-      "clue": "Office"
+      "clue": "Garage; inspect the lowrider registration plate.",
+      "source": "https://gtagta.com/safe-codes/",
+      "sources": [
+        "https://gtagta.com/safe-codes/",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ]
     },
     {
       "id": 4,
@@ -42,7 +63,12 @@
       "area": "Grassrivers",
       "code": "6769",
       "status": "Reported",
-      "clue": "Dock building"
+      "clue": "Dock warehouse at Cottonmouth Lake.",
+      "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
+      "sources": [
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ]
     },
     {
       "id": 5,
@@ -74,7 +100,12 @@
       "area": "Vice City",
       "code": "4444",
       "status": "Reported",
-      "clue": "Fridge note"
+      "clue": "Note on the fridge.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://gta6mapinfo.com/safe-codes/"
+      ]
     },
     {
       "id": 9,
@@ -113,8 +144,13 @@
       "name": "Leonida Carrier Warehouse",
       "area": "Vice City",
       "code": "9256",
-      "status": "Reported",
-      "clue": "Balsero office"
+      "status": "Disputed",
+      "clue": "Balsero warehouse; 9256 is reported, but other guides flag the combination as disputed.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://gta6mapinfo.com/safe-codes/"
+      ]
     },
     {
       "id": 14,
@@ -138,7 +174,12 @@
       "area": "Watson Bay",
       "code": "1886 / 1887",
       "status": "Disputed",
-      "clue": "Bobcat Key"
+      "clue": "Bobcat Key; guides disagree between 1886 and 1887.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://stealthygaming.com/gta-6-safe-codes/"
+      ]
     },
     {
       "id": 17,
@@ -154,7 +195,12 @@
       "area": "Grassrivers",
       "code": "44017",
       "status": "Reported",
-      "clue": "Kitchen"
+      "clue": "Read the digits on the trailer postcards.",
+      "source": "https://gtagta.com/safe-codes/",
+      "sources": [
+        "https://gtagta.com/safe-codes/",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ]
     },
     {
       "id": 19,
@@ -162,7 +208,12 @@
       "area": "Mariana County",
       "code": "0072",
       "status": "Reported",
-      "clue": "Gullet Marsh"
+      "clue": "Research outpost in Pelican Valley.",
+      "source": "https://gta6mapinfo.com/safe-codes/",
+      "sources": [
+        "https://gta6mapinfo.com/safe-codes/",
+        "https://gtadojo.com/guides/all-safe-codes"
+      ]
     },
     {
       "id": 20,
@@ -170,7 +221,11 @@
       "area": "Belville / Vice City",
       "code": "62412",
       "status": "Disputed",
-      "clue": "District uncertain"
+      "clue": "Tracker reports the code beneath a collectible card on the top floor; district uncertain.",
+      "source": "https://tracker.gg/gta6/safe-codes",
+      "sources": [
+        "https://tracker.gg/gta6/safe-codes"
+      ]
     },
     {
       "id": 21,
@@ -266,7 +321,11 @@
       "area": "Coast",
       "code": "731997 / 4242",
       "status": "Disputed",
-      "clue": "Inside wreck"
+      "clue": "Inside the wreck; inspect behind a painting. Both codes are reported.",
+      "source": "https://tracker.gg/gta6/safe-codes",
+      "sources": [
+        "https://tracker.gg/gta6/safe-codes"
+      ]
     },
     {
       "id": 33,
