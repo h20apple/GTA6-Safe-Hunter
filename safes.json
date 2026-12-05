@@ -3,7 +3,8 @@
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
-    "2026-12-05: Added second Brooks Boatworks safe (no code); refined seven entries and flagged conflicting reports."
+    "2026-12-05: Added second Brooks Boatworks safe (no code); refined seven entries and flagged conflicting reports.",
+    "2026-12-05: Added 36 approximate community map positions from Leonida Atlas / GTA6SafeCode; codes unchanged."
   ],
   "safes": [
     {
@@ -20,7 +21,12 @@
         "https://www.keengamer.com/articles/guides/gta-6-kingpin-bowling-alley-safe-code-and-all-loot-locations/",
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
         "https://gtagta.com/safe-codes/"
-      ]
+      ],
+      "x": -6420,
+      "y": 3820,
+      "coordinateSource": "https://gta6safecode.com/safe/kingpin-bowling/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 1,
@@ -35,7 +41,12 @@
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
         "https://gtagta.com/safe-codes/"
-      ]
+      ],
+      "x": -6560,
+      "y": 3700,
+      "coordinateSource": "https://gta6safecode.com/safe/brooks-boatworks/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 2,
@@ -48,7 +59,12 @@
       "sources": [
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
         "https://gtagta.com/safe-codes/"
-      ]
+      ],
+      "x": -6860,
+      "y": 3970,
+      "coordinateSource": "https://gta6safecode.com/safe/la-cascara-motel/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 3,
@@ -61,7 +77,12 @@
       "sources": [
         "https://gtagta.com/safe-codes/",
         "https://www.gtabase.com/gta-6/map/?feature=safe"
-      ]
+      ],
+      "x": -2667,
+      "y": -3241,
+      "coordinateSource": "https://gta6safecode.com/safe/nova-auto-junkyard/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 4,
@@ -74,7 +95,12 @@
       "sources": [
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
         "https://www.gtabase.com/gta-6/map/?feature=safe"
-      ]
+      ],
+      "x": -3477,
+      "y": -4497,
+      "coordinateSource": "https://gta6safecode.com/safe/sunrise-rv-park/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 5,
@@ -82,7 +108,12 @@
       "area": "Port Gellhorn",
       "code": "2008",
       "status": "Mission",
-      "clue": "Office"
+      "clue": "Office",
+      "x": -6373,
+      "y": 3577,
+      "coordinateSource": "https://gta6safecode.com/safe/delights-cabaret/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 6,
@@ -95,7 +126,12 @@
       "sources": [
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
         "https://www.gtabase.com/gta-6/map/?feature=safe"
-      ]
+      ],
+      "x": -1327,
+      "y": 3100,
+      "coordinateSource": "https://gta6safecode.com/safe/farm-fix-meth-lab/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 7,
@@ -103,7 +139,12 @@
       "area": "Belville",
       "code": "1982",
       "status": "Reported",
-      "clue": "Biker hideout"
+      "clue": "Biker hideout",
+      "x": -2600,
+      "y": 4071,
+      "coordinateSource": "https://gta6safecode.com/safe/biker-hideout/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 8,
@@ -116,7 +157,12 @@
       "sources": [
         "https://www.gtabase.com/gta-6/map/?feature=safe",
         "https://gta6mapinfo.com/safe-codes/"
-      ]
+      ],
+      "x": -1262,
+      "y": 1198,
+      "coordinateSource": "https://gta6safecode.com/safe/janjaks-garage/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 9,
@@ -124,7 +170,12 @@
       "area": "Vice City",
       "code": "4124",
       "status": "Reported",
-      "clue": "Upstairs"
+      "clue": "Upstairs",
+      "x": -950,
+      "y": 1530,
+      "coordinateSource": "https://gta6safecode.com/safe/illegal-sneaker-trade/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 10,
@@ -132,7 +183,12 @@
       "area": "Vice City",
       "code": "1965",
       "status": "Reported",
-      "clue": "Upper level"
+      "clue": "Upper level",
+      "x": -1000,
+      "y": 320,
+      "coordinateSource": "https://gta6safecode.com/safe/casa-guardia/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 11,
@@ -140,7 +196,12 @@
       "area": "Vice City",
       "code": "8046",
       "status": "Reported",
-      "clue": "Little Cuba"
+      "clue": "Little Cuba",
+      "x": -1400,
+      "y": 160,
+      "coordinateSource": "https://gta6safecode.com/safe/saber-shipping-yard/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 12,
@@ -148,7 +209,12 @@
       "area": "Vice City",
       "code": "1122",
       "status": "Disputed",
-      "clue": "Check office map"
+      "clue": "Check office map",
+      "x": -1200,
+      "y": 120,
+      "coordinateSource": "https://gta6safecode.com/safe/saber-shipping-facility/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 13,
@@ -161,7 +227,12 @@
       "sources": [
         "https://www.gtabase.com/gta-6/map/?feature=safe",
         "https://gta6mapinfo.com/safe-codes/"
-      ]
+      ],
+      "x": -2050,
+      "y": 700,
+      "coordinateSource": "https://gta6safecode.com/safe/leonida-carrier-warehouse/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 14,
@@ -182,7 +253,12 @@
       "sources": [
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
         "https://www.gtabase.com/gta-6/map/?feature=safe"
-      ]
+      ],
+      "x": -4800,
+      "y": -3100,
+      "coordinateSource": "https://gta6safecode.com/safe/watson-bay-safehouse/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 16,
@@ -196,7 +272,12 @@
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
         "https://www.gtabase.com/gta-6/map/?feature=safe",
         "https://stealthygaming.com/gta-6-safe-codes/"
-      ]
+      ],
+      "x": -6408,
+      "y": -2478,
+      "coordinateSource": "https://gta6safecode.com/safe/palmer-fishing-warehouse/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 17,
@@ -204,7 +285,12 @@
       "area": "Vice City",
       "code": "031462",
       "status": "Reported",
-      "clue": "Balsero"
+      "clue": "Balsero",
+      "x": -2330,
+      "y": 585,
+      "coordinateSource": "https://gta6safecode.com/safe/black-eagle-warehouse-safe/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 18,
@@ -217,7 +303,12 @@
       "sources": [
         "https://gtagta.com/safe-codes/",
         "https://www.gtabase.com/gta-6/map/?feature=safe"
-      ]
+      ],
+      "x": -3480,
+      "y": -4788,
+      "coordinateSource": "https://gta6safecode.com/safe/cottonmouth-lake-trailer/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 19,
@@ -230,7 +321,12 @@
       "sources": [
         "https://gta6mapinfo.com/safe-codes/",
         "https://gtadojo.com/guides/all-safe-codes"
-      ]
+      ],
+      "x": -2750,
+      "y": -3750,
+      "coordinateSource": "https://gta6safecode.com/safe/pelican-valley-outpost/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 20,
@@ -250,7 +346,12 @@
       "area": "Vice City",
       "code": "955214",
       "status": "Disputed",
-      "clue": "District uncertain"
+      "clue": "District uncertain",
+      "x": -648,
+      "y": 665,
+      "coordinateSource": "https://gta6safecode.com/safe/marbelle-hotel/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 22,
@@ -258,7 +359,12 @@
       "area": "Emerald Springs",
       "code": "23554",
       "status": "Reported",
-      "clue": "Exact position uncertain"
+      "clue": "Exact position uncertain",
+      "x": -4450,
+      "y": 2100,
+      "coordinateSource": "https://gta6safecode.com/safe/deserted-home/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 23,
@@ -266,7 +372,12 @@
       "area": "Sharktooth Island",
       "code": "2975",
       "status": "Reported",
-      "clue": "Exact room uncertain"
+      "clue": "Exact room uncertain",
+      "x": 180,
+      "y": 5270,
+      "coordinateSource": "https://gta6safecode.com/safe/presidents-bunker-safe/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 24,
@@ -274,7 +385,12 @@
       "area": "Sundown Airfield",
       "code": "3718",
       "status": "Mission",
-      "clue": "The Last Mile"
+      "clue": "The Last Mile",
+      "x": -817,
+      "y": 4360,
+      "coordinateSource": "https://gta6safecode.com/safe/sundown-airfield-hangar/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 25,
@@ -282,7 +398,12 @@
       "area": "Vice City",
       "code": "1680",
       "status": "Mission",
-      "clue": "Ocean Beach"
+      "clue": "Ocean Beach",
+      "x": 1775,
+      "y": 1016,
+      "coordinateSource": "https://gta6safecode.com/safe/casa-de-empeno/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 26,
@@ -298,7 +419,12 @@
       "area": "Peacock Bay",
       "code": "0104",
       "status": "Mission",
-      "clue": "Rear corridor"
+      "clue": "Rear corridor",
+      "x": -1204,
+      "y": -1723,
+      "coordinateSource": "https://gta6safecode.com/safe/donovan-banks/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 28,
@@ -306,7 +432,12 @@
       "area": "Vice City",
       "code": "4207",
       "status": "Reported",
-      "clue": "Mall Rats"
+      "clue": "Mall Rats",
+      "x": 1710,
+      "y": 880,
+      "coordinateSource": "https://gta6safecode.com/safe/legendary-custom-jewelry/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 29,
@@ -318,7 +449,12 @@
       "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
       "sources": [
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/"
-      ]
+      ],
+      "x": -907,
+      "y": 1300,
+      "coordinateSource": "https://gta6safecode.com/safe/cigar-import-front/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 30,
@@ -326,7 +462,12 @@
       "area": "Mount Hailes",
       "code": "1818",
       "status": "Reported",
-      "clue": "Certificates"
+      "clue": "Certificates",
+      "x": 300,
+      "y": 4300,
+      "coordinateSource": "https://gta6safecode.com/safe/mount-hailes-club/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 31,
@@ -346,7 +487,12 @@
       "source": "https://tracker.gg/gta6/safe-codes",
       "sources": [
         "https://tracker.gg/gta6/safe-codes"
-      ]
+      ],
+      "x": -7977,
+      "y": -501,
+      "coordinateSource": "https://gta6safecode.com/safe/belpoint-shipwreck/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 33,
@@ -354,7 +500,12 @@
       "area": "Leonida",
       "code": "0502",
       "status": "Reported",
-      "clue": "Fixed status uncertain"
+      "clue": "Fixed status uncertain",
+      "x": -283,
+      "y": 2127,
+      "coordinateSource": "https://gta6safecode.com/safe/covgari-jewelry/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 34,
@@ -370,7 +521,12 @@
       "area": "Bayside",
       "code": "",
       "status": "Random",
-      "clue": "Find current clue"
+      "clue": "Find current clue",
+      "x": -460,
+      "y": 990,
+      "coordinateSource": "https://gta6safecode.com/safe/uncle-jacks-liquor/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 36,
@@ -394,7 +550,12 @@
       "area": "Bayside",
       "code": "",
       "status": "Random",
-      "clue": "Find current clue"
+      "clue": "Find current clue",
+      "x": -380,
+      "y": 1024,
+      "coordinateSource": "https://gta6safecode.com/safe/lombank-bayside/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 39,
@@ -402,7 +563,12 @@
       "area": "Leonida",
       "code": "",
       "status": "Random",
-      "clue": "Find current clue"
+      "clue": "Find current clue",
+      "x": -6350,
+      "y": 3367,
+      "coordinateSource": "https://gta6safecode.com/safe/avery-pawn/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 40,
@@ -410,7 +576,12 @@
       "area": "Leonida",
       "code": "",
       "status": "Random",
-      "clue": "Find current clue"
+      "clue": "Find current clue",
+      "x": 1658,
+      "y": 1345,
+      "coordinateSource": "https://gta6safecode.com/safe/ayoka-jewelers/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 41,
@@ -418,7 +589,12 @@
       "area": "Capri",
       "code": "",
       "status": "Random",
-      "clue": "Find current clue"
+      "clue": "Find current clue",
+      "x": -6852,
+      "y": 234,
+      "coordinateSource": "https://gta6safecode.com/safe/victoria-lee-jeweler/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 42,
@@ -438,7 +614,12 @@
       "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
       "sources": [
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/"
-      ]
+      ],
+      "x": -4521,
+      "y": 8753,
+      "coordinateSource": "https://gta6safecode.com/safe/carter-mining-boathouse/",
+      "coordinatePrecision": "approximate",
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
     },
     {
       "id": 44,
