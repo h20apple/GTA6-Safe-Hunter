@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
-    "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added."
+    "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
+    "2026-12-05: Added second Brooks Boatworks safe (no code); refined seven entries and flagged conflicting reports."
   ],
   "safes": [
     {
@@ -10,10 +11,13 @@
       "name": "Kingpin Bowling",
       "area": "Port Gellhorn",
       "code": "0300",
-      "status": "Reported",
-      "clue": "Back office; combination on the Brooks Boatworks wall map.",
-      "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
+      "status": "Disputed",
+      "clue": "Northeast office near bowling pins; Brooks wall map gives 0300. Some guides print 0330, but multiple gameplay guides support 0300.",
+      "source": "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/",
       "sources": [
+        "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/",
+        "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
+        "https://www.keengamer.com/articles/guides/gta-6-kingpin-bowling-alley-safe-code-and-all-loot-locations/",
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
         "https://gtagta.com/safe-codes/"
       ]
@@ -24,9 +28,11 @@
       "area": "Port Gellhorn",
       "code": "6823",
       "status": "Reported",
-      "clue": "Warehouse safe; combination on the wall map in the separate office.",
-      "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
+      "clue": "Main warehouse upper-floor pool room; code on the wall map in the separate upstairs office.",
+      "source": "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/",
       "sources": [
+        "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/",
+        "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
         "https://gtagta.com/safe-codes/"
       ]
@@ -84,7 +90,12 @@
       "area": "Belville",
       "code": "2121",
       "status": "Reported",
-      "clue": "Upstairs office"
+      "clue": "Upper-floor office; combination on a lab notepad.",
+      "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ]
     },
     {
       "id": 7,
@@ -166,7 +177,12 @@
       "area": "Watson Bay",
       "code": "1819",
       "status": "Reported",
-      "clue": "Exact room uncertain"
+      "clue": "Kitchen, below microwave.",
+      "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ]
     },
     {
       "id": 16,
@@ -174,9 +190,10 @@
       "area": "Watson Bay",
       "code": "1886 / 1887",
       "status": "Disputed",
-      "clue": "Bobcat Key; guides disagree between 1886 and 1887.",
-      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "clue": "Upper lounge; check downstairs computer for the actual combination.",
+      "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
       "sources": [
+        "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
         "https://www.gtabase.com/gta-6/map/?feature=safe",
         "https://stealthygaming.com/gta-6-safe-codes/"
       ]
@@ -296,8 +313,12 @@
       "name": "Cigar Import Front",
       "area": "Vice City",
       "code": "1426",
-      "status": "Reported",
-      "clue": "Exact room uncertain"
+      "status": "Disputed",
+      "clue": "Conflicting reports: VICE lists a break-open safe rather than a keypad; 1426 remains unverified. Check the in-game prompt.",
+      "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/"
+      ]
     },
     {
       "id": 30,
@@ -413,7 +434,11 @@
       "area": "Countryside",
       "code": "",
       "status": "Random",
-      "clue": "Find current clue"
+      "clue": "Redhill, north of Mount Kalaga; two safes use on-site notes. Single-source report; codes vary.",
+      "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/"
+      ]
     },
     {
       "id": 44,
@@ -422,6 +447,20 @@
       "code": "",
       "status": "Random",
       "clue": "Find current clue"
+    },
+    {
+      "id": 45,
+      "name": "Brooks Boatworks — second safe",
+      "area": "Port Gellhorn",
+      "code": "",
+      "status": "Reported",
+      "clue": "Green wooden building west of warehouse; upstairs rear office, on filing cabinet. Break Open interaction; no keypad code. Single-source gameplay report.",
+      "source": "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/",
+      "sources": [
+        "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/"
+      ],
+      "added": "2026-12-05",
+      "openingMethod": "Break Open"
     }
   ]
 }
