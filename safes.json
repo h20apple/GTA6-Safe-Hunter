@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
     "2026-12-05: Added second Brooks Boatworks safe (no code); refined seven entries and flagged conflicting reports.",
-    "2026-12-05: Added 36 approximate community map positions from Leonida Atlas / GTA6SafeCode; codes unchanged."
+    "2026-12-05: Added 36 approximate community map positions from Leonida Atlas / GTA6SafeCode; codes unchanged.",
+    "2026-12-07: Added four reported variable-code safe locations; clarified Uncle Jack’s Liquor. No new fixed codes."
   ],
   "safes": [
     {
@@ -521,12 +522,17 @@
       "area": "Bayside",
       "code": "",
       "status": "Random",
-      "clue": "Find current clue",
+      "clue": "Find current code in game. Tracker reports 7869 for one Bayside encounter, but shop codes can vary; not a universal combination.",
       "x": -460,
       "y": 990,
       "coordinateSource": "https://gta6safecode.com/safe/uncle-jacks-liquor/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "source": "https://tracker.gg/gta6/safe-codes",
+      "sources": [
+        "https://tracker.gg/gta6/safe-codes",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ]
     },
     {
       "id": 36,
@@ -642,6 +648,58 @@
       ],
       "added": "2026-12-05",
       "openingMethod": "Break Open"
+    },
+    {
+      "id": 46,
+      "name": "Blanc & Giroux",
+      "area": "Decor District",
+      "code": "",
+      "status": "Random",
+      "clue": "Variable code on security-room computer note; upstairs office safe. Single guide report.",
+      "source": "https://gta6safecode.codes/",
+      "sources": [
+        "https://gta6safecode.codes/"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": 47,
+      "name": "Roval Jewelry",
+      "area": "Decor District",
+      "code": "",
+      "status": "Random",
+      "clue": "Variable code on note near register; back-office safe. Single guide report.",
+      "source": "https://gta6safecode.codes/",
+      "sources": [
+        "https://gta6safecode.codes/"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": 48,
+      "name": "Fast Cash pawn shop",
+      "area": "Little Cuba",
+      "code": "",
+      "status": "Random",
+      "clue": "Community reports different codes; use current in-game clue rather than a fixed combination.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": 49,
+      "name": "Gaming room safe",
+      "area": "La Perle",
+      "code": "",
+      "status": "Random",
+      "clue": "Community map reports changing code on fridge door.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-07"
     }
   ]
 }
