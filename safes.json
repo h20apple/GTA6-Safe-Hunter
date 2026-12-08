@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
     "2026-12-05: Added second Brooks Boatworks safe (no code); refined seven entries and flagged conflicting reports.",
     "2026-12-05: Added 36 approximate community map positions from Leonida Atlas / GTA6SafeCode; codes unchanged.",
-    "2026-12-07: Added four reported variable-code safe locations; clarified Uncle Jack’s Liquor. No new fixed codes."
+    "2026-12-07: Added four reported variable-code safe locations; clarified Uncle Jack’s Liquor. No new fixed codes.",
+    "2026-12-08: Added Pawn Stash (variable, single-source); clarified Kingpin Bowling 0300 versus 0330."
   ],
   "safes": [
     {
@@ -14,14 +15,16 @@
       "area": "Port Gellhorn",
       "code": "0300",
       "status": "Disputed",
-      "clue": "Northeast office near bowling pins; Brooks wall map gives 0300. Some guides print 0330, but multiple gameplay guides support 0300.",
+      "clue": "Use 0300, including the leading zero. The Brooks Boatworks wall map supports this value; 0330 is an alternative published report, likely a transcription error. Safe is in the east-side back office.",
       "source": "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/",
       "sources": [
         "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/",
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
         "https://www.keengamer.com/articles/guides/gta-6-kingpin-bowling-alley-safe-code-and-all-loot-locations/",
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
-        "https://gtagta.com/safe-codes/"
+        "https://gtagta.com/safe-codes/",
+        "https://allthings.how/gta-6-robbery-safe-codes/",
+        "https://gtadojo.com/guides/all-safe-codes"
       ],
       "x": -6420,
       "y": 3820,
@@ -700,6 +703,19 @@
         "https://www.gtabase.com/gta-6/map/?feature=safe"
       ],
       "added": "2026-12-07"
+    },
+    {
+      "id": 50,
+      "name": "Pawn Stash",
+      "area": "La Perle, Vice City",
+      "code": "",
+      "status": "Random",
+      "clue": "Single-guide report documents different codes on two visits. Check the note beside the counter phone or the current in-game pickup prompt.",
+      "source": "https://allthings.how/gta-6-robbery-safe-codes/",
+      "sources": [
+        "https://allthings.how/gta-6-robbery-safe-codes/"
+      ],
+      "added": "2026-12-08"
     }
   ]
 }
