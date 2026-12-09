@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
     "2026-12-05: Added second Brooks Boatworks safe (no code); refined seven entries and flagged conflicting reports.",
     "2026-12-05: Added 36 approximate community map positions from Leonida Atlas / GTA6SafeCode; codes unchanged.",
     "2026-12-07: Added four reported variable-code safe locations; clarified Uncle Jack’s Liquor. No new fixed codes.",
-    "2026-12-08: Added Pawn Stash (variable, single-source); clarified Kingpin Bowling 0300 versus 0330."
+    "2026-12-08: Added Pawn Stash (variable, single-source); clarified Kingpin Bowling 0300 versus 0330.",
+    "2026-12-09: Added five reported safes (two with reported codes); improved clues and sources for five existing entries. New map coordinates pending."
   ],
   "safes": [
     {
@@ -112,12 +113,17 @@
       "area": "Port Gellhorn",
       "code": "2008",
       "status": "Mission",
-      "clue": "Office",
+      "clue": "Afternoon Delight mission; backstage office safe.",
       "x": -6373,
       "y": 3577,
       "coordinateSource": "https://gta6safecode.com/safe/delights-cabaret/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "source": "https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/",
+      "sources": [
+        "https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/",
+        "https://gtami.com/en/guides/safe-codes/"
+      ]
     },
     {
       "id": 6,
@@ -143,12 +149,17 @@
       "area": "Belville",
       "code": "1982",
       "status": "Reported",
-      "clue": "Biker hideout",
+      "clue": "Look for the founding year on the clubhouse flag.",
       "x": -2600,
       "y": 4071,
       "coordinateSource": "https://gta6safecode.com/safe/biker-hideout/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "source": "https://gtami.com/en/guides/safe-codes/",
+      "sources": [
+        "https://gtami.com/en/guides/safe-codes/",
+        "https://tracker.gg/gta6/safe-codes"
+      ]
     },
     {
       "id": 8,
@@ -244,7 +255,11 @@
       "area": "Vice City",
       "code": "5800",
       "status": "Reported",
-      "clue": "Waxman Island"
+      "clue": "Check the laptop email in a yard container. Single guide report.",
+      "source": "https://gtami.com/en/guides/safe-codes/",
+      "sources": [
+        "https://gtami.com/en/guides/safe-codes/"
+      ]
     },
     {
       "id": 15,
@@ -415,7 +430,12 @@
       "area": "Vice City",
       "code": "6815",
       "status": "Mission",
-      "clue": "Downtown"
+      "clue": "Mission combination only; subsequent robberies may use a different code.",
+      "source": "https://tracker.gg/gta6/safe-codes",
+      "sources": [
+        "https://tracker.gg/gta6/safe-codes",
+        "https://gtami.com/en/guides/safe-codes/"
+      ]
     },
     {
       "id": 27,
@@ -479,7 +499,12 @@
       "area": "Mile Zero Station",
       "code": "80085",
       "status": "Reported",
-      "clue": "West of station"
+      "clue": "Check emails on the Mile Zero Station computer.",
+      "source": "https://tracker.gg/gta6/safe-codes",
+      "sources": [
+        "https://tracker.gg/gta6/safe-codes",
+        "https://rockstarspy.com/gta-6/gta-6-safe-codes/"
+      ]
     },
     {
       "id": 32,
@@ -716,6 +741,72 @@
         "https://allthings.how/gta-6-robbery-safe-codes/"
       ],
       "added": "2026-12-08"
+    },
+    {
+      "id": 51,
+      "name": "Gabriella cargo ship safe",
+      "area": "Leonida Bay / Watson Bay",
+      "code": "0521",
+      "status": "Reported",
+      "clue": "Two guides report this combination for a submerged ship safe; exact ship identity and position not independently verified.",
+      "source": "https://heistnotes.net/codes/",
+      "sources": [
+        "https://heistnotes.net/codes/",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-09"
+    },
+    {
+      "id": 52,
+      "name": "Lake Tallaloko cabin — upstairs safe",
+      "area": "Millport",
+      "code": "7304",
+      "status": "Reported",
+      "clue": "Single community map report; check the local clue before relying on the code.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-09"
+    },
+    {
+      "id": 53,
+      "name": "Lake Tallaloko cabin — bedroom safe",
+      "area": "Millport",
+      "code": "",
+      "status": "Reported",
+      "clue": "Community map reports a separate bedroom safe requiring no code.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-09"
+    },
+    {
+      "id": 54,
+      "name": "Stockyard top-floor office",
+      "area": "Stockyard",
+      "code": "",
+      "status": "Random",
+      "clue": "Community map lists differing combinations; check the sticky note on the nearby desk. Single-source report.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-09"
+    },
+    {
+      "id": 55,
+      "name": "La Perle slum house",
+      "area": "La Perle",
+      "code": "",
+      "status": "Random",
+      "clue": "Community map reports differing codes; check the note near the rear door. Single-source report.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-09"
     }
   ]
 }
