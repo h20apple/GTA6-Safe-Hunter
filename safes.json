@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -7,7 +7,8 @@
     "2026-12-05: Added 36 approximate community map positions from Leonida Atlas / GTA6SafeCode; codes unchanged.",
     "2026-12-07: Added four reported variable-code safe locations; clarified Uncle Jack’s Liquor. No new fixed codes.",
     "2026-12-08: Added Pawn Stash (variable, single-source); clarified Kingpin Bowling 0300 versus 0330.",
-    "2026-12-09: Added five reported safes (two with reported codes); improved clues and sources for five existing entries. New map coordinates pending."
+    "2026-12-09: Added five reported safes (two with reported codes); improved clues and sources for five existing entries. New map coordinates pending.",
+    "2026-12-10: Added four reported safe locations; separated motel and shipwreck codes, corrected Tallaloko door-code classification and Mall Rats variable code."
   ],
   "safes": [
     {
@@ -454,14 +455,18 @@
       "id": 28,
       "name": "Legendary Custom Jewelry",
       "area": "Vice City",
-      "code": "4207",
-      "status": "Reported",
-      "clue": "Mall Rats",
+      "code": "",
+      "status": "Random",
+      "clue": "Mall Rats mission: 4207 is a reported example, not a universal combination; use the current mission clue.",
       "x": 1710,
       "y": 880,
       "coordinateSource": "https://gta6safecode.com/safe/legendary-custom-jewelry/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "sources": [
+        "https://gta6pocket.com/en/safe-codes/"
+      ],
+      "source": "https://gta6pocket.com/en/safe-codes/"
     },
     {
       "id": 29,
@@ -510,12 +515,15 @@
       "id": 32,
       "name": "Belpoint Shipwreck",
       "area": "Coast",
-      "code": "731997 / 4242",
+      "code": "731997",
       "status": "Disputed",
-      "clue": "Inside the wreck; inspect behind a painting. Both codes are reported.",
+      "clue": "Inspect behind the painting aboard the wreck. 731997 is reported for this yacht; 4242 is separately documented at Big Day Motel Room 115, although Tracker also lists it for the wreck. Verify locally.",
       "source": "https://tracker.gg/gta6/safe-codes",
       "sources": [
-        "https://tracker.gg/gta6/safe-codes"
+        "https://tracker.gg/gta6/safe-codes",
+        "https://gta6pocket.com/en/safe-codes/",
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://www.vicehunters.com/find/motel-room-115"
       ],
       "x": -7977,
       "y": -501,
@@ -760,12 +768,13 @@
       "id": 52,
       "name": "Lake Tallaloko cabin — upstairs safe",
       "area": "Millport",
-      "code": "7304",
+      "code": "",
       "status": "Reported",
-      "clue": "Single community map report; check the local clue before relying on the code.",
+      "clue": "7304 is reported for the upstairs ritual-room door, not established as a safe combination. A jewellery lockbox is reported inside; check local access requirements.",
       "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
       "sources": [
-        "https://www.gtabase.com/gta-6/map/?feature=safe"
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://gta6pocket.com/en/safe-codes/"
       ],
       "added": "2026-12-09"
     },
@@ -807,6 +816,64 @@
         "https://www.gtabase.com/gta-6/map/?feature=safe"
       ],
       "added": "2026-12-09"
+    },
+    {
+      "id": 56,
+      "name": "Big Day Motel — Room 115",
+      "area": "North Ambrosia, US-35",
+      "code": "4242",
+      "status": "Reported",
+      "clue": "Multiple guides and a gameplay report agree on 4242; listen to the character in the bathroom for the current combination. Fixed status not independently established.",
+      "source": "https://www.vicehunters.com/find/motel-room-115",
+      "sources": [
+        "https://www.vicehunters.com/find/motel-room-115",
+        "https://gtaafterdark.com/guides/safe-055/",
+        "https://gta6pocket.com/en/safe-codes/"
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": 57,
+      "name": "Keyline Painters warehouse",
+      "area": "Key Lento",
+      "code": "",
+      "status": "Random",
+      "clue": "Reports give different combinations. Read the note on the noticeboard near the warehouse crates.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://gta6pocket.com/en/safe-codes/",
+        "https://gamemap.co.kr/en/guides/gta6-safe-codes/"
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": 58,
+      "name": "Irons Building Supply",
+      "area": "Ambrosia",
+      "code": "",
+      "status": "Reported",
+      "clue": "No keypad reported; use the in-game pry-open interaction on the safe in the upstairs office.",
+      "source": "https://gta6safecode.com/safe/irons-building-supply/",
+      "sources": [
+        "https://gta6safecode.com/safe/irons-building-supply/",
+        "https://gta6pocket.com/en/safe-codes/",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "id": 59,
+      "name": "Catalan Key guarded house",
+      "area": "Catalan Key",
+      "code": "",
+      "status": "Random",
+      "clue": "Single community map report: upstairs office safe; look for the current code on a note near the downstairs entrance.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-10"
     }
   ]
 }
