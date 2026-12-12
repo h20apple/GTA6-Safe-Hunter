@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -8,7 +8,8 @@
     "2026-12-07: Added four reported variable-code safe locations; clarified Uncle Jack’s Liquor. No new fixed codes.",
     "2026-12-08: Added Pawn Stash (variable, single-source); clarified Kingpin Bowling 0300 versus 0330.",
     "2026-12-09: Added five reported safes (two with reported codes); improved clues and sources for five existing entries. New map coordinates pending.",
-    "2026-12-10: Added four reported safe locations; separated motel and shipwreck codes, corrected Tallaloko door-code classification and Mall Rats variable code."
+    "2026-12-10: Added four reported safe locations; separated motel and shipwreck codes, corrected Tallaloko door-code classification and Mall Rats variable code.",
+    "2026-12-12: Clarified Black Eagle door versus safe codes, Blanc & Giroux encounter code, and disputed La Perle slum house report. No new safes."
   ],
   "safes": [
     {
@@ -305,12 +306,18 @@
       "area": "Vice City",
       "code": "031462",
       "status": "Reported",
-      "clue": "Balsero",
+      "clue": "Balsero office: published guides agree that 789987 opens the office door, not the safe. The safe is on the right inside; its 031462 combination is reportedly shown on the computer login screen.",
       "x": -2330,
       "y": 585,
       "coordinateSource": "https://gta6safecode.com/safe/black-eagle-warehouse-safe/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "source": "https://tracker.gg/gta6/safe-codes",
+      "sources": [
+        "https://tracker.gg/gta6/safe-codes",
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://gtami.com/en/guides/safe-codes/"
+      ]
     },
     {
       "id": 18,
@@ -691,10 +698,12 @@
       "area": "Decor District",
       "code": "",
       "status": "Random",
-      "clue": "Variable code on security-room computer note; upstairs office safe. Single guide report.",
+      "clue": "Free-roam code varies; check the current security-room clue. Tracker reports 1632 for a specific encounter, not a universal combination.",
       "source": "https://gta6safecode.codes/",
       "sources": [
-        "https://gta6safecode.codes/"
+        "https://gta6safecode.codes/",
+        "https://tracker.gg/gta6/safe-codes",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
       ],
       "added": "2026-12-07"
     },
@@ -809,8 +818,8 @@
       "name": "La Perle slum house",
       "area": "La Perle",
       "code": "",
-      "status": "Random",
-      "clue": "Community map reports differing codes; check the note near the rear door. Single-source report.",
+      "status": "Disputed",
+      "clue": "GTABase's December 11 guide lists 9790, but earlier reports describe changing codes. Check the current note; fixed-code status remains disputed.",
       "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
       "sources": [
         "https://www.gtabase.com/gta-6/map/?feature=safe"
