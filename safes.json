@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -9,7 +9,8 @@
     "2026-12-08: Added Pawn Stash (variable, single-source); clarified Kingpin Bowling 0300 versus 0330.",
     "2026-12-09: Added five reported safes (two with reported codes); improved clues and sources for five existing entries. New map coordinates pending.",
     "2026-12-10: Added four reported safe locations; separated motel and shipwreck codes, corrected Tallaloko door-code classification and Mall Rats variable code.",
-    "2026-12-12: Clarified Black Eagle door versus safe codes, Blanc & Giroux encounter code, and disputed La Perle slum house report. No new safes."
+    "2026-12-12: Clarified Black Eagle door versus safe codes, Blanc & Giroux encounter code, and disputed La Perle slum house report. No new safes.",
+    "2026-12-13: Improved clues and source links for Sneaker apartment, Saber Shipping Facility, Palmer Fishing Warehouse and Chatfield Storage; no new safes or code changes."
   ],
   "safes": [
     {
@@ -184,15 +185,20 @@
     {
       "id": 9,
       "name": "Sneaker apartment",
-      "area": "Vice City",
+      "area": "Vice City — La Perle",
       "code": "4124",
       "status": "Reported",
-      "clue": "Upstairs",
+      "clue": "La Perle: find the note in the Drip Drops back room; the safe is upstairs in the apartment across the alley.",
       "x": -950,
       "y": 1530,
       "coordinateSource": "https://gta6safecode.com/safe/illegal-sneaker-trade/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "source": "https://allthings.how/gta-6-robbery-safe-codes/",
+      "sources": [
+        "https://allthings.how/gta-6-robbery-safe-codes/",
+        "https://gtami.com/en/guides/safe-codes/"
+      ]
     },
     {
       "id": 10,
@@ -223,15 +229,20 @@
     {
       "id": 12,
       "name": "Saber Shipping Facility",
-      "area": "Vice City",
+      "area": "Vice City — Little Cuba",
       "code": "1122",
       "status": "Disputed",
-      "clue": "Check office map",
+      "clue": "Little Cuba: the Guardia note identifies 1122 as the office code. Two guides support this value; earlier disputed classification retained pending gameplay verification.",
       "x": -1200,
       "y": 120,
       "coordinateSource": "https://gta6safecode.com/safe/saber-shipping-facility/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "source": "https://allthings.how/gta-6-robbery-safe-codes/",
+      "sources": [
+        "https://allthings.how/gta-6-robbery-safe-codes/",
+        "https://gtami.com/en/guides/safe-codes/"
+      ]
     },
     {
       "id": 13,
@@ -254,13 +265,14 @@
     {
       "id": 14,
       "name": "Chatfield Storage & Logistics",
-      "area": "Vice City",
+      "area": "Vice City — Waxman Island",
       "code": "5800",
       "status": "Reported",
-      "clue": "Check the laptop email in a yard container. Single guide report.",
+      "clue": "Waxman Island: check the laptop email in a yard container. Two published guides report 5800.",
       "source": "https://gtami.com/en/guides/safe-codes/",
       "sources": [
-        "https://gtami.com/en/guides/safe-codes/"
+        "https://gtami.com/en/guides/safe-codes/",
+        "https://allthings.how/gta-6-robbery-safe-codes/"
       ]
     },
     {
@@ -287,12 +299,13 @@
       "area": "Watson Bay",
       "code": "1886 / 1887",
       "status": "Disputed",
-      "clue": "Upper lounge; check downstairs computer for the actual combination.",
+      "clue": "Upper lounge; check the email on the computer under the stairs. The December 11 AllThingsHow guide supports 1886; 1887 remains an alternative unverified report.",
       "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
       "sources": [
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
         "https://www.gtabase.com/gta-6/map/?feature=safe",
-        "https://stealthygaming.com/gta-6-safe-codes/"
+        "https://stealthygaming.com/gta-6-safe-codes/",
+        "https://allthings.how/gta-6-robbery-safe-codes/"
       ],
       "x": -6408,
       "y": -2478,
