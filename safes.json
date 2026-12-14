@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -10,7 +10,8 @@
     "2026-12-09: Added five reported safes (two with reported codes); improved clues and sources for five existing entries. New map coordinates pending.",
     "2026-12-10: Added four reported safe locations; separated motel and shipwreck codes, corrected Tallaloko door-code classification and Mall Rats variable code.",
     "2026-12-12: Clarified Black Eagle door versus safe codes, Blanc & Giroux encounter code, and disputed La Perle slum house report. No new safes.",
-    "2026-12-13: Improved clues and source links for Sneaker apartment, Saber Shipping Facility, Palmer Fishing Warehouse and Chatfield Storage; no new safes or code changes."
+    "2026-12-13: Improved clues and source links for Sneaker apartment, Saber Shipping Facility, Palmer Fishing Warehouse and Chatfield Storage; no new safes or code changes.",
+    "2026-12-14: Added two single-source safe reports (Crosstown garage and Xero Food Mart); clarified conflicting Palmer Fishing codes. No new fixed codes."
   ],
   "safes": [
     {
@@ -299,7 +300,7 @@
       "area": "Watson Bay",
       "code": "1886 / 1887",
       "status": "Disputed",
-      "clue": "Upper lounge; check the email on the computer under the stairs. The December 11 AllThingsHow guide supports 1886; 1887 remains an alternative unverified report.",
+      "clue": "Upper lounge; check the computer email beneath the stairs. AllThingsHow (December 11) reports 1886, while GTABase (December 13) lists 1887. Neither is established as universal; verify the local clue.",
       "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
       "sources": [
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
@@ -896,6 +897,32 @@
         "https://www.gtabase.com/gta-6/map/?feature=safe"
       ],
       "added": "2026-12-10"
+    },
+    {
+      "name": "Crosstown garage safe",
+      "area": "Crosstown",
+      "code": "",
+      "status": "Random",
+      "clue": "Single-source community map reports multiple combinations. Look for a green note on the table beside the garage shutter.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "id": 60,
+      "added": "2026-12-14",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ]
+    },
+    {
+      "name": "Xero Food Mart — South Kelly County",
+      "area": "Buckskin Swamp",
+      "code": "",
+      "status": "Reported",
+      "clue": "Single-source community map reports a lockbox on a filing cabinet in the back office of the US-183 store. Code requirement unknown.",
+      "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
+      "id": 61,
+      "added": "2026-12-14",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ]
     }
   ]
 }
