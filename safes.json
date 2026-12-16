@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -12,7 +12,8 @@
     "2026-12-12: Clarified Black Eagle door versus safe codes, Blanc & Giroux encounter code, and disputed La Perle slum house report. No new safes.",
     "2026-12-13: Improved clues and source links for Sneaker apartment, Saber Shipping Facility, Palmer Fishing Warehouse and Chatfield Storage; no new safes or code changes.",
     "2026-12-14: Added two single-source safe reports (Crosstown garage and Xero Food Mart); clarified conflicting Palmer Fishing codes. No new fixed codes.",
-    "2026-12-15: Improved Janjak’s Garage and Leonida Carrier Warehouse clues with hands-on guide sources; no new safes or code changes."
+    "2026-12-15: Improved Janjak’s Garage and Leonida Carrier Warehouse clues with hands-on guide sources; no new safes or code changes.",
+    "2026-12-16: Improved location and clue details for Nova Auto, Sunrise RV Park, Watson Bay, Belville laundromat and Marbelle Hotel; no new safes or code changes."
   ],
   "safes": [
     {
@@ -82,11 +83,13 @@
       "area": "Hamlet",
       "code": "7777",
       "status": "Reported",
-      "clue": "Garage; inspect the lowrider registration plate.",
+      "clue": "Hamlet garage; GTAMI and RaidDex locate the combination on the wall opposite the safe. Earlier report mentioned a lowrider plate; verify the local clue.",
       "source": "https://gtagta.com/safe-codes/",
       "sources": [
         "https://gtagta.com/safe-codes/",
-        "https://www.gtabase.com/gta-6/map/?feature=safe"
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://raiddex.com/en/gta-6/guides/safe-codes",
+        "https://gtami.com/en/guides/safe-codes/"
       ],
       "x": -2667,
       "y": -3241,
@@ -100,11 +103,13 @@
       "area": "Grassrivers",
       "code": "6769",
       "status": "Reported",
-      "clue": "Dock warehouse at Cottonmouth Lake.",
+      "clue": "Dockside warehouse at Cottonmouth Lake; check the notepad in the nearby Kingfishers shack east of the roundabout.",
       "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
       "sources": [
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
-        "https://www.gtabase.com/gta-6/map/?feature=safe"
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://raiddex.com/en/gta-6/guides/safe-codes",
+        "https://gtami.com/en/guides/safe-codes/"
       ],
       "x": -3477,
       "y": -4497,
@@ -285,11 +290,13 @@
       "area": "Watson Bay",
       "code": "1819",
       "status": "Reported",
-      "clue": "Kitchen, below microwave.",
+      "clue": "Safe below the kitchen microwave; the combination appears on the final line of an email on the kitchen computer.",
       "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
       "sources": [
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
-        "https://www.gtabase.com/gta-6/map/?feature=safe"
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://raiddex.com/en/gta-6/guides/safe-codes",
+        "https://gtami.com/en/guides/safe-codes/"
       ],
       "x": -4800,
       "y": -3100,
@@ -378,10 +385,12 @@
       "area": "Belville / Vice City",
       "code": "62412",
       "status": "Disputed",
-      "clue": "Tracker reports the code beneath a collectible card on the top floor; district uncertain.",
+      "clue": "Northwest Belville according to RaidDex; enter through the roof and inspect beneath the collectible card on the upper floor. GTAMI also reports 62412. Earlier disputed status retained.",
       "source": "https://tracker.gg/gta6/safe-codes",
       "sources": [
-        "https://tracker.gg/gta6/safe-codes"
+        "https://tracker.gg/gta6/safe-codes",
+        "https://raiddex.com/en/gta-6/guides/safe-codes",
+        "https://gtami.com/en/guides/safe-codes/"
       ]
     },
     {
@@ -390,12 +399,16 @@
       "area": "Vice City",
       "code": "955214",
       "status": "Disputed",
-      "clue": "District uncertain",
+      "clue": "Crosstown according to RaidDex and GTAMI; ground-floor safe, with the combination circled on an old rooftop note. Earlier disputed status retained.",
       "x": -648,
       "y": 665,
       "coordinateSource": "https://gta6safecode.com/safe/marbelle-hotel/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "sources": [
+        "https://raiddex.com/en/gta-6/guides/safe-codes",
+        "https://gtami.com/en/guides/safe-codes/"
+      ]
     },
     {
       "id": 22,
