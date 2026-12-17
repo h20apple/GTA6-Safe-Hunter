@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -13,7 +13,8 @@
     "2026-12-13: Improved clues and source links for Sneaker apartment, Saber Shipping Facility, Palmer Fishing Warehouse and Chatfield Storage; no new safes or code changes.",
     "2026-12-14: Added two single-source safe reports (Crosstown garage and Xero Food Mart); clarified conflicting Palmer Fishing codes. No new fixed codes.",
     "2026-12-15: Improved Janjak’s Garage and Leonida Carrier Warehouse clues with hands-on guide sources; no new safes or code changes.",
-    "2026-12-16: Improved location and clue details for Nova Auto, Sunrise RV Park, Watson Bay, Belville laundromat and Marbelle Hotel; no new safes or code changes."
+    "2026-12-16: Improved location and clue details for Nova Auto, Sunrise RV Park, Watson Bay, Belville laundromat and Marbelle Hotel; no new safes or code changes.",
+    "2026-12-17: Added Icegem Diamonds & Watches (single-source, variable); clarified conflicting Marbelle, Carter Mining and Uncle Jack’s/Stormy reports."
   ],
   "safes": [
     {
@@ -399,7 +400,7 @@
       "area": "Vice City",
       "code": "955214",
       "status": "Disputed",
-      "clue": "Crosstown according to RaidDex and GTAMI; ground-floor safe, with the combination circled on an old rooftop note. Earlier disputed status retained.",
+      "clue": "Crosstown according to RaidDex and GTAMI; ground-floor safe, with the combination circled on an old rooftop note. Earlier disputed status retained. GTA Addict reports that Eurogamer's 10 December list gives 95521 instead; verify the rooftop note.",
       "x": -648,
       "y": 665,
       "coordinateSource": "https://gta6safecode.com/safe/marbelle-hotel/",
@@ -407,7 +408,8 @@
       "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
       "sources": [
         "https://raiddex.com/en/gta-6/guides/safe-codes",
-        "https://gtami.com/en/guides/safe-codes/"
+        "https://gtami.com/en/guides/safe-codes/",
+        "https://gtaaddict.com/gta-6/safe-codes/"
       ]
     },
     {
@@ -595,7 +597,7 @@
       "area": "Bayside",
       "code": "",
       "status": "Random",
-      "clue": "Find current code in game. Tracker reports 7869 for one Bayside encounter, but shop codes can vary; not a universal combination.",
+      "clue": "Free-roam combinations may vary. A Bayside encounter (also called Stormy's safe) is reported with 7869 by GTABase and GTA Addict; check the email on the back-room laptop for the actual code. Do not assume it is universal.",
       "x": -460,
       "y": 990,
       "coordinateSource": "https://gta6safecode.com/safe/uncle-jacks-liquor/",
@@ -604,7 +606,9 @@
       "source": "https://tracker.gg/gta6/safe-codes",
       "sources": [
         "https://tracker.gg/gta6/safe-codes",
-        "https://www.gtabase.com/gta-6/map/?feature=safe"
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://gtaaddict.com/gta-6/safe-codes/",
+        "https://gtami.com/en/guides/safe-codes/"
       ]
     },
     {
@@ -689,10 +693,12 @@
       "area": "Countryside",
       "code": "",
       "status": "Random",
-      "clue": "Redhill, north of Mount Kalaga; two safes use on-site notes. Single-source report; codes vary.",
+      "clue": "Redhill, north of Mount Kalaga; two safes use on-site notes. Single-source report; codes vary. Other guides place a Carter Mining robbery near Bonanza on Okchiloha Bay and disagree on the number of safes. Reports include 2132, 0886, 9842 and 2416; use the note on the worktable rather than a fixed code. Exact site identity remains uncertain.",
       "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
       "sources": [
-        "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/"
+        "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
+        "https://gta6.house/library/locations/carter-mining-boathouse",
+        "https://gtaaddict.com/gta-6/safe-codes/"
       ],
       "x": -4521,
       "y": 8753,
@@ -939,6 +945,19 @@
       "sources": [
         "https://www.gtabase.com/gta-6/map/?feature=safe"
       ]
+    },
+    {
+      "id": 62,
+      "name": "Icegem Diamonds & Watches",
+      "area": "Downtown, Vice City",
+      "code": "",
+      "status": "Random",
+      "clue": "Single-source report from Tracker.gg lists 2532 for a store encounter; later robberies may change the combination. Use the current in-game clue; no universal code established.",
+      "source": "https://tracker.gg/gta6/safe-codes",
+      "sources": [
+        "https://tracker.gg/gta6/safe-codes"
+      ],
+      "added": "2026-12-17"
     }
   ]
 }
