@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -14,7 +14,8 @@
     "2026-12-14: Added two single-source safe reports (Crosstown garage and Xero Food Mart); clarified conflicting Palmer Fishing codes. No new fixed codes.",
     "2026-12-15: Improved Janjak’s Garage and Leonida Carrier Warehouse clues with hands-on guide sources; no new safes or code changes.",
     "2026-12-16: Improved location and clue details for Nova Auto, Sunrise RV Park, Watson Bay, Belville laundromat and Marbelle Hotel; no new safes or code changes.",
-    "2026-12-17: Added Icegem Diamonds & Watches (single-source, variable); clarified conflicting Marbelle, Carter Mining and Uncle Jack’s/Stormy reports."
+    "2026-12-17: Added Icegem Diamonds & Watches (single-source, variable); clarified conflicting Marbelle, Carter Mining and Uncle Jack’s/Stormy reports.",
+    "2026-12-18: Added Prairie Court trailer (variable code, two sources); improved Avery Pawn location and note clue. No new fixed codes."
   ],
   "safes": [
     {
@@ -643,15 +644,21 @@
     {
       "id": 39,
       "name": "Avery Pawn",
-      "area": "Leonida",
+      "area": "Port Gellhorn",
       "code": "",
       "status": "Random",
-      "clue": "Find current clue",
+      "clue": "Chapter 2, Hit Avery Pawn. In-game combination varies by save; check the green note near the back-room calendar or staff noticeboard, or use the Safe Code? dialogue. Safe is beside the desk in the rear office.",
       "x": -6350,
       "y": 3367,
       "coordinateSource": "https://gta6safecode.com/safe/avery-pawn/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "source": "https://www.gtaboom.com/gta-6-avery-pawn-robbery-guide-55b9/",
+      "sources": [
+        "https://www.gtaboom.com/gta-6-avery-pawn-robbery-guide-55b9/",
+        "https://www.videogameschronicle.com/guide/gta-6-avery-pawn-shop-safe-code-how-to-find-and-open-the-safe/",
+        "https://www.gtavl.com/news/gta-6-safe-codes/"
+      ]
     },
     {
       "id": 40,
@@ -958,6 +965,20 @@
         "https://tracker.gg/gta6/safe-codes"
       ],
       "added": "2026-12-17"
+    },
+    {
+      "id": 63,
+      "name": "Prairie Court trailer",
+      "area": "Port Gellhorn",
+      "code": "",
+      "status": "Random",
+      "clue": "Read the green note beneath the laptop on the indoor workbench. The safe is on a reddish cabinet in the rear room beyond the kitchen. Multiple different combinations are reported; use your own note.",
+      "source": "https://getvicekeys.com/guides/gta-6-prairie-court-trailer-safe-code",
+      "sources": [
+        "https://getvicekeys.com/guides/gta-6-prairie-court-trailer-safe-code",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-18"
     }
   ]
 }
