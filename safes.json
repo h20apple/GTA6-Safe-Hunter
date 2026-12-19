@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -15,7 +15,8 @@
     "2026-12-15: Improved Janjak’s Garage and Leonida Carrier Warehouse clues with hands-on guide sources; no new safes or code changes.",
     "2026-12-16: Improved location and clue details for Nova Auto, Sunrise RV Park, Watson Bay, Belville laundromat and Marbelle Hotel; no new safes or code changes.",
     "2026-12-17: Added Icegem Diamonds & Watches (single-source, variable); clarified conflicting Marbelle, Carter Mining and Uncle Jack’s/Stormy reports.",
-    "2026-12-18: Added Prairie Court trailer (variable code, two sources); improved Avery Pawn location and note clue. No new fixed codes."
+    "2026-12-18: Added Prairie Court trailer (variable code, two sources); improved Avery Pawn location and note clue. No new fixed codes.",
+    "2026-12-19: Added three Ocean Beach Lombank branches as single-source locations with randomized codes; retained Bayside entry."
   ],
   "safes": [
     {
@@ -979,6 +980,48 @@
         "https://www.gtabase.com/gta-6/map/?feature=safe"
       ],
       "added": "2026-12-18"
+    },
+    {
+      "id": 64,
+      "name": "Lombank — Northern Ocean Beach",
+      "area": "Northern Ocean Beach, Vice City",
+      "code": "",
+      "status": "Random",
+      "clue": "South of Oldby Island; small branch, high security. Check the security office computer for the current combination. Single-source location report (VICE hands-on guide); no fixed code established.",
+      "source": "https://www.vice.com/en/article/gta-6-lombank-ocean-beach-safe-code/",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-lombank-ocean-beach-safe-code/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/"
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "id": 65,
+      "name": "Lombank — Harborside Avenue",
+      "area": "Western Ocean Beach, Vice City",
+      "code": "",
+      "status": "Random",
+      "clue": "East of Starfish Island, north of the Waxman Island bridge; large branch, medium security. Ask the in-game teller or inspect the security-room whiteboard. Single-source location report (VICE hands-on guide); no fixed code established.",
+      "source": "https://www.vice.com/en/article/gta-6-lombank-ocean-beach-safe-code/",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-lombank-ocean-beach-safe-code/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/"
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "id": 66,
+      "name": "Lombank — Southern Ocean Beach",
+      "area": "Southern Ocean Beach, Vice City",
+      "code": "",
+      "status": "Random",
+      "clue": "South of the Waxman Island bridge; large branch, high security. Inspect the rear security-room computers for the current combination. Single-source location report (VICE hands-on guide); no fixed code established.",
+      "source": "https://www.vice.com/en/article/gta-6-lombank-ocean-beach-safe-code/",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-lombank-ocean-beach-safe-code/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/"
+      ],
+      "added": "2026-12-19"
     }
   ]
 }
