@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -16,7 +16,8 @@
     "2026-12-16: Improved location and clue details for Nova Auto, Sunrise RV Park, Watson Bay, Belville laundromat and Marbelle Hotel; no new safes or code changes.",
     "2026-12-17: Added Icegem Diamonds & Watches (single-source, variable); clarified conflicting Marbelle, Carter Mining and Uncle Jack’s/Stormy reports.",
     "2026-12-18: Added Prairie Court trailer (variable code, two sources); improved Avery Pawn location and note clue. No new fixed codes.",
-    "2026-12-19: Added three Ocean Beach Lombank branches as single-source locations with randomized codes; retained Bayside entry."
+    "2026-12-19: Added three Ocean Beach Lombank branches as single-source locations with randomized codes; retained Bayside entry.",
+    "2026-12-20: Added Royal Bay Marina (local clue, fixed code unverified); clarified Uncle Jack's, La Perle slum house and Room 115."
   ],
   "safes": [
     {
@@ -599,7 +600,7 @@
       "area": "Bayside",
       "code": "",
       "status": "Random",
-      "clue": "Free-roam combinations may vary. A Bayside encounter (also called Stormy's safe) is reported with 7869 by GTABase and GTA Addict; check the email on the back-room laptop for the actual code. Do not assume it is universal.",
+      "clue": "Bayside back-office safe, also called Stormy's safe: multiple guides report 7869 from Tyson Kowalski's message on the laptop. Use the current in-game clue if different; universal fixed status not established.",
       "x": -460,
       "y": 990,
       "coordinateSource": "https://gta6safecode.com/safe/uncle-jacks-liquor/",
@@ -610,7 +611,9 @@
         "https://tracker.gg/gta6/safe-codes",
         "https://www.gtabase.com/gta-6/map/?feature=safe",
         "https://gtaaddict.com/gta-6/safe-codes/",
-        "https://gtami.com/en/guides/safe-codes/"
+        "https://gtami.com/en/guides/safe-codes/",
+        "https://www.gtavl.com/news/gta-6-safe-codes/",
+        "https://gtacity.gg/en/gta-6/map/stormy-safe-bayside"
       ]
     },
     {
@@ -863,10 +866,12 @@
       "area": "La Perle",
       "code": "",
       "status": "Disputed",
-      "clue": "GTABase's December 11 guide lists 9790, but earlier reports describe changing codes. Check the current note; fixed-code status remains disputed.",
+      "clue": "Reported combinations 9790 and 6291 differ between players. Check the note near the back door; no universal fixed code established.",
       "source": "https://www.gtabase.com/gta-6/map/?feature=safe",
       "sources": [
-        "https://www.gtabase.com/gta-6/map/?feature=safe"
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://tracker.gg/gta6/safe-codes",
+        "https://gta6choices.com/questions/safe-codes"
       ],
       "added": "2026-12-09"
     },
@@ -876,12 +881,14 @@
       "area": "North Ambrosia, US-35",
       "code": "4242",
       "status": "Reported",
-      "clue": "Multiple guides and a gameplay report agree on 4242; listen to the character in the bathroom for the current combination. Fixed status not independently established.",
+      "clue": "Near Jackson's Tire Co off US-35. The keypad safe is on drawers in the closet beside the bathroom; listen to the bathtub dialogue for 4242. Multiple guides agree; use the local clue if different.",
       "source": "https://www.vicehunters.com/find/motel-room-115",
       "sources": [
         "https://www.vicehunters.com/find/motel-room-115",
         "https://gtaafterdark.com/guides/safe-055/",
-        "https://gta6pocket.com/en/safe-codes/"
+        "https://gta6pocket.com/en/safe-codes/",
+        "https://gta6smash.com/guides/gta-6-big-day-motel-room-115-safe-code/",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
       ],
       "added": "2026-12-10"
     },
@@ -1022,6 +1029,20 @@
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/"
       ],
       "added": "2026-12-19"
+    },
+    {
+      "id": 67,
+      "name": "Royal Bay Marina warehouse",
+      "area": "Watson Bay",
+      "code": "",
+      "status": "Random",
+      "clue": "Small keypad safe in the marina warehouse. Two guides report 0135, but advise reading the last four digits of the phone number on the marina sign; fixed status not established.",
+      "source": "https://tracker.gg/gta6/safe-codes",
+      "sources": [
+        "https://tracker.gg/gta6/safe-codes",
+        "https://gta6choices.com/questions/safe-codes"
+      ],
+      "added": "2026-12-20"
     }
   ]
 }
