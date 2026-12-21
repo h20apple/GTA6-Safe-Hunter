@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -17,7 +17,8 @@
     "2026-12-17: Added Icegem Diamonds & Watches (single-source, variable); clarified conflicting Marbelle, Carter Mining and Uncle Jack’s/Stormy reports.",
     "2026-12-18: Added Prairie Court trailer (variable code, two sources); improved Avery Pawn location and note clue. No new fixed codes.",
     "2026-12-19: Added three Ocean Beach Lombank branches as single-source locations with randomized codes; retained Bayside entry.",
-    "2026-12-20: Added Royal Bay Marina (local clue, fixed code unverified); clarified Uncle Jack's, La Perle slum house and Room 115."
+    "2026-12-20: Added Royal Bay Marina (local clue, fixed code unverified); clarified Uncle Jack's, La Perle slum house and Room 115.",
+    "2026-12-21: Distinguished Saber yard and facility reports; corroborated Brooks Boatworks second safe (no keypad)."
   ],
   "safes": [
     {
@@ -231,12 +232,16 @@
       "area": "Vice City",
       "code": "8046",
       "status": "Reported",
-      "clue": "Little Cuba",
+      "clue": "Little Cuba shipping yard office: 8046 is reported by GTA Playbook. Distinct from the Balsero shipping facility (1122). Fixed status remains unverified.",
       "x": -1400,
       "y": 160,
       "coordinateSource": "https://gta6safecode.com/safe/saber-shipping-yard/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
+      "sources": [
+        "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      ]
     },
     {
       "id": 12,
@@ -244,7 +249,7 @@
       "area": "Vice City — Little Cuba",
       "code": "1122",
       "status": "Disputed",
-      "clue": "Little Cuba: the Guardia note identifies 1122 as the office code. Two guides support this value; earlier disputed classification retained pending gameplay verification.",
+      "clue": "GTA Playbook identifies 1122 with the Balsero warehouse, not the Little Cuba yard (8046). Insider Gaming locates the facility on the water between Salton, Rockridge and Little Cuba. Earlier location reports conflict; map pin remains approximate and unverified.",
       "x": -1200,
       "y": 120,
       "coordinateSource": "https://gta6safecode.com/safe/saber-shipping-facility/",
@@ -253,7 +258,9 @@
       "source": "https://allthings.how/gta-6-robbery-safe-codes/",
       "sources": [
         "https://allthings.how/gta-6-robbery-safe-codes/",
-        "https://gtami.com/en/guides/safe-codes/"
+        "https://gtami.com/en/guides/safe-codes/",
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://insider-gaming.com/gta-6-saber-shipping-facility-all-key-valuables/"
       ]
     },
     {
@@ -731,10 +738,11 @@
       "area": "Port Gellhorn",
       "code": "",
       "status": "Reported",
-      "clue": "Green wooden building west of warehouse; upstairs rear office, on filing cabinet. Break Open interaction; no keypad code. Single-source gameplay report.",
+      "clue": "Green wooden building west of warehouse; upstairs rear office, on filing cabinet. Break Open interaction; no keypad code. Leonida Guide also reports a second safe in the green building requiring no code.",
       "source": "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/",
       "sources": [
-        "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/"
+        "https://space4games.com/en/games-en/gta-6-brooks-boatworks-safe-codes-vapid-smuggler-caracara-and-clunker-556-location/",
+        "https://leonidaguide.com/guides/gta-6-safe-codes"
       ],
       "added": "2026-12-05",
       "openingMethod": "Break Open"
