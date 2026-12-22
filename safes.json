@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -18,7 +18,8 @@
     "2026-12-18: Added Prairie Court trailer (variable code, two sources); improved Avery Pawn location and note clue. No new fixed codes.",
     "2026-12-19: Added three Ocean Beach Lombank branches as single-source locations with randomized codes; retained Bayside entry.",
     "2026-12-20: Added Royal Bay Marina (local clue, fixed code unverified); clarified Uncle Jack's, La Perle slum house and Room 115.",
-    "2026-12-21: Distinguished Saber yard and facility reports; corroborated Brooks Boatworks second safe (no keypad)."
+    "2026-12-21: Distinguished Saber yard and facility reports; corroborated Brooks Boatworks second safe (no keypad).",
+    "2026-12-22: Documented reported fixed-code exceptions for Uncle Jack’s and Payline Loans; retained variable classifications pending confirmation."
   ],
   "safes": [
     {
@@ -607,7 +608,7 @@
       "area": "Bayside",
       "code": "",
       "status": "Random",
-      "clue": "Bayside back-office safe, also called Stormy's safe: multiple guides report 7869 from Tyson Kowalski's message on the laptop. Use the current in-game clue if different; universal fixed status not established.",
+      "clue": "Bayside back-office safe, also called Stormy's safe: multiple guides report 7869 from Tyson Kowalski's message on the laptop. Use the current in-game clue if different; universal fixed status not established. GTA Playbook's 21 December guide explicitly reports this as an exception to randomized liquor-store codes; fixed status remains unverified independently.",
       "x": -460,
       "y": 990,
       "coordinateSource": "https://gta6safecode.com/safe/uncle-jacks-liquor/",
@@ -620,7 +621,8 @@
         "https://gtaaddict.com/gta-6/safe-codes/",
         "https://gtami.com/en/guides/safe-codes/",
         "https://www.gtavl.com/news/gta-6-safe-codes/",
-        "https://gtacity.gg/en/gta-6/map/stormy-safe-bayside"
+        "https://gtacity.gg/en/gta-6/map/stormy-safe-bayside",
+        "https://gtaplaybook.com/gta6/answers/safe-codes/"
       ]
     },
     {
@@ -629,7 +631,11 @@
       "area": "Leonida",
       "code": "",
       "status": "Random",
-      "clue": "Find current clue"
+      "clue": "Find the current local clue. GTA Playbook reports a Hamlet branch named Payline Loans 247 with code 1046 as an exception; this generic entry remains variable pending independent confirmation.",
+      "sources": [
+        "https://gtaplaybook.com/gta6/answers/safe-codes/"
+      ],
+      "source": "https://gtaplaybook.com/gta6/answers/safe-codes/"
     },
     {
       "id": 37,
