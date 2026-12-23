@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -19,7 +19,8 @@
     "2026-12-19: Added three Ocean Beach Lombank branches as single-source locations with randomized codes; retained Bayside entry.",
     "2026-12-20: Added Royal Bay Marina (local clue, fixed code unverified); clarified Uncle Jack's, La Perle slum house and Room 115.",
     "2026-12-21: Distinguished Saber yard and facility reports; corroborated Brooks Boatworks second safe (no keypad).",
-    "2026-12-22: Documented reported fixed-code exceptions for Uncle Jack’s and Payline Loans; retained variable classifications pending confirmation."
+    "2026-12-22: Documented reported fixed-code exceptions for Uncle Jack’s and Payline Loans; retained variable classifications pending confirmation.",
+    "2026-12-23: Cross-checked La Cascara Motel code and improved access directions using VICE and GamesRadar+."
   ],
   "safes": [
     {
@@ -71,11 +72,13 @@
       "area": "Port Gellhorn",
       "code": "6969",
       "status": "Reported",
-      "clue": "Upper-floor lieutenant room; combination on the Brooks Boatworks wall map.",
+      "clue": "Upper-floor lieutenant room; combination on the Brooks Boatworks wall map. Enter via the northern stairwell, reach the top floor and look for the yellow KEEP OUT wall and metal mesh doorway.",
       "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
       "sources": [
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
-        "https://gtagta.com/safe-codes/"
+        "https://gtagta.com/safe-codes/",
+        "https://www.vice.com/en/article/la-cascara-motel-gta-6-safe-code/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/"
       ],
       "x": -6860,
       "y": 3970,
