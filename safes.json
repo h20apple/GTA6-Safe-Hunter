@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -21,7 +21,8 @@
     "2026-12-21: Distinguished Saber yard and facility reports; corroborated Brooks Boatworks second safe (no keypad).",
     "2026-12-22: Documented reported fixed-code exceptions for Uncle Jack’s and Payline Loans; retained variable classifications pending confirmation.",
     "2026-12-23: Cross-checked La Cascara Motel code and improved access directions using VICE and GamesRadar+.",
-    "2026-12-24: Corroborated Delights Cabaret mission code and added Vicki text-message clue."
+    "2026-12-24: Corroborated Delights Cabaret mission code and added Vicki text-message clue.",
+    "2026-12-25: Cross-checked three Guardia Brothers codes and refined locations and shared map clue; corrected Saber Shipping Facility area to Balsero. Pins unchanged."
   ],
   "safes": [
     {
@@ -223,23 +224,29 @@
     {
       "id": 10,
       "name": "Casa Guardia",
-      "area": "Vice City",
+      "area": "Vice City — Little Cuba",
       "code": "1965",
       "status": "Reported",
-      "clue": "Upper level",
+      "clue": "NW 3rd Avenue near 5th Street; upper-floor office near the Cuban flag. All three combinations appear on the upstairs office map at Saber Shipping Facility. VICE and GamesRadar agree on the codes.",
       "x": -1000,
       "y": 320,
       "coordinateSource": "https://gta6safecode.com/safe/casa-guardia/",
       "coordinatePrecision": "approximate",
-      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json"
+      "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-guardia-brothers-safe-codes/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+        "https://neonatlasguide.com/guides/gta-6-safe-locations/"
+      ],
+      "source": "https://www.vice.com/en/article/gta-6-guardia-brothers-safe-codes/"
     },
     {
       "id": 11,
       "name": "Saber Shipping Yard",
-      "area": "Vice City",
+      "area": "Vice City — Little Cuba",
       "code": "8046",
       "status": "Reported",
-      "clue": "Little Cuba shipping yard office: 8046 is reported by GTA Playbook. Distinct from the Balsero shipping facility (1122). Fixed status remains unverified.",
+      "clue": "Northbrook Drive; rear office of the northwest warehouse. All three combinations appear on the upstairs office map at Saber Shipping Facility. VICE and GamesRadar agree on the codes.",
       "x": -1400,
       "y": 160,
       "coordinateSource": "https://gta6safecode.com/safe/saber-shipping-yard/",
@@ -247,16 +254,19 @@
       "coordinateDataset": "https://github.com/lmdatech/gta6-leonida-atlas/blob/main/public/assets/street-leonida/maps/safes-51455d5.json",
       "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
       "sources": [
-        "https://gtaplaybook.com/gta6/answers/safe-codes/"
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://www.vice.com/en/article/gta-6-guardia-brothers-safe-codes/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+        "https://neonatlasguide.com/guides/gta-6-safe-locations/"
       ]
     },
     {
       "id": 12,
       "name": "Saber Shipping Facility",
-      "area": "Vice City — Little Cuba",
+      "area": "Vice City — Balsero",
       "code": "1122",
       "status": "Disputed",
-      "clue": "GTA Playbook identifies 1122 with the Balsero warehouse, not the Little Cuba yard (8046). Insider Gaming locates the facility on the water between Salton, Rockridge and Little Cuba. Earlier location reports conflict; map pin remains approximate and unverified.",
+      "clue": "Westbrook Drive near the railway; use the exterior lift to reach the roof, then descend to the upper office. Earlier area reports conflict; existing map pin remains unverified. All three combinations appear on the upstairs office map at Saber Shipping Facility. VICE and GamesRadar agree on the codes.",
       "x": -1200,
       "y": 120,
       "coordinateSource": "https://gta6safecode.com/safe/saber-shipping-facility/",
@@ -267,7 +277,10 @@
         "https://allthings.how/gta-6-robbery-safe-codes/",
         "https://gtami.com/en/guides/safe-codes/",
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
-        "https://insider-gaming.com/gta-6-saber-shipping-facility-all-key-valuables/"
+        "https://insider-gaming.com/gta-6-saber-shipping-facility-all-key-valuables/",
+        "https://www.vice.com/en/article/gta-6-guardia-brothers-safe-codes/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+        "https://neonatlasguide.com/guides/gta-6-safe-locations/"
       ]
     },
     {
