@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -22,7 +22,8 @@
     "2026-12-22: Documented reported fixed-code exceptions for Uncle Jack’s and Payline Loans; retained variable classifications pending confirmation.",
     "2026-12-23: Cross-checked La Cascara Motel code and improved access directions using VICE and GamesRadar+.",
     "2026-12-24: Corroborated Delights Cabaret mission code and added Vicki text-message clue.",
-    "2026-12-25: Cross-checked three Guardia Brothers codes and refined locations and shared map clue; corrected Saber Shipping Facility area to Balsero. Pins unchanged."
+    "2026-12-25: Cross-checked three Guardia Brothers codes and refined locations and shared map clue; corrected Saber Shipping Facility area to Balsero. Pins unchanged.",
+    "2026-12-26: Added recent corroboration for Palmer Fishing Warehouse's computer clue; retained disputed 1886/1887 codes."
   ],
   "safes": [
     {
@@ -341,13 +342,15 @@
       "area": "Watson Bay",
       "code": "1886 / 1887",
       "status": "Disputed",
-      "clue": "Upper lounge; check the computer email beneath the stairs. AllThingsHow (December 11) reports 1886, while GTABase (December 13) lists 1887. Neither is established as universal; verify the local clue.",
+      "clue": "Upper lounge; check the computer email beneath the stairs. AllThingsHow (December 11) reports 1886, while GTABase (December 13) lists 1887. Neither is established as universal; verify the local clue. December 24 sources still disagree: GTAnswers and GTA6Data favor 1886; GTABase lists 1887. Check the ground-floor computer before heading upstairs.",
       "source": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
       "sources": [
         "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
         "https://www.gtabase.com/gta-6/map/?feature=safe",
         "https://stealthygaming.com/gta-6-safe-codes/",
-        "https://allthings.how/gta-6-robbery-safe-codes/"
+        "https://allthings.how/gta-6-robbery-safe-codes/",
+        "https://gtanswers.com/guides/all-safe-and-keypad-codes/",
+        "https://gta6data.com/gta-6-safe-codes/"
       ],
       "x": -6408,
       "y": -2478,
