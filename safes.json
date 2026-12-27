@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -23,7 +23,8 @@
     "2026-12-23: Cross-checked La Cascara Motel code and improved access directions using VICE and GamesRadar+.",
     "2026-12-24: Corroborated Delights Cabaret mission code and added Vicki text-message clue.",
     "2026-12-25: Cross-checked three Guardia Brothers codes and refined locations and shared map clue; corrected Saber Shipping Facility area to Balsero. Pins unchanged.",
-    "2026-12-26: Added recent corroboration for Palmer Fishing Warehouse's computer clue; retained disputed 1886/1887 codes."
+    "2026-12-26: Added recent corroboration for Palmer Fishing Warehouse's computer clue; retained disputed 1886/1887 codes.",
+    "2026-12-27: Clarified Pelican Valley safe puzzle and separate boathouse keypad; added supporting sources. No new safes or code changes."
   ],
   "safes": [
     {
@@ -401,11 +402,14 @@
       "area": "Mariana County",
       "code": "0072",
       "status": "Reported",
-      "clue": "Research outpost in Pelican Valley.",
+      "clue": "Restore power using the exterior breaker on the main house, then use the floor markings to find the computer password CLEAVES. The successful specimen number 0036 doubled gives 0072 for the Titanvault safe. The separate boathouse keypad is reported as 0212, not the safe code. Use the in-game clues if different.",
       "source": "https://gta6mapinfo.com/safe-codes/",
       "sources": [
         "https://gta6mapinfo.com/safe-codes/",
-        "https://gtadojo.com/guides/all-safe-codes"
+        "https://gtadojo.com/guides/all-safe-codes",
+        "https://gtanswers.com/guides/all-safe-and-keypad-codes/",
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://gtami.com/en/guides/safe-codes/"
       ],
       "x": -2750,
       "y": -3750,
