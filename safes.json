@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -25,7 +25,8 @@
     "2026-12-25: Cross-checked three Guardia Brothers codes and refined locations and shared map clue; corrected Saber Shipping Facility area to Balsero. Pins unchanged.",
     "2026-12-26: Added recent corroboration for Palmer Fishing Warehouse's computer clue; retained disputed 1886/1887 codes.",
     "2026-12-27: Clarified Pelican Valley safe puzzle and separate boathouse keypad; added supporting sources. No new safes or code changes.",
-    "2026-12-28: Flagged conflicting underwater safe codes and corroborated Carter Mining Boathouse random-code behavior. No new safes."
+    "2026-12-28: Flagged conflicting underwater safe codes and corroborated Carter Mining Boathouse random-code behavior. No new safes.",
+    "2026-12-29: Added Ocean Beach storage garage and 247 TitanVault; documented conflicting Royal Bay Marina reports without changing random classification."
   ],
   "safes": [
     {
@@ -1079,13 +1080,45 @@
       "area": "Watson Bay",
       "code": "",
       "status": "Random",
-      "clue": "Small keypad safe in the marina warehouse. Two guides report 0135, but advise reading the last four digits of the phone number on the marina sign; fixed status not established.",
+      "clue": "Keypad safe in the upstairs warehouse office. Reports include 0135 and 0156; read the last four digits of the phone number on the exterior marina sign in your own game. Fixed status not established.",
       "source": "https://tracker.gg/gta6/safe-codes",
       "sources": [
         "https://tracker.gg/gta6/safe-codes",
-        "https://gta6choices.com/questions/safe-codes"
+        "https://gta6choices.com/questions/safe-codes",
+        "https://www.gtabase.com/gta-6/map/?feature=safe",
+        "https://techwiser.com/gta-6-safe-code-locations/"
       ],
       "added": "2026-12-20"
+    },
+    {
+      "id": 68,
+      "name": "Ocean Beach storage garage",
+      "area": "Southern Ocean Beach, Vice Beach",
+      "code": "02605",
+      "status": "Reported",
+      "clue": "Clear the pallets blocking the southernmost storage unit using the nearby forklift. The safe sits on a filing cabinet; check the label on the red parts bin. Preserve the leading zero. Multiple guides agree.",
+      "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
+      "sources": [
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://gtajim.com/locations/place/safe-109/",
+        "https://gtapro.io/gta6/areas/ocean-beach"
+      ],
+      "added": "2026-12-29"
+    },
+    {
+      "id": 69,
+      "name": "Ocean Beach 247 — TitanVault",
+      "area": "Ocean Beach, Vice Beach",
+      "code": "1739",
+      "status": "Reported",
+      "clue": "Purple-lit back room of the 247 store. Reconstruct 0628 from the fridge magnets and missing floor magnet, then add one to each digit as instructed by the notepad. The separate office safe has a variable code. Multiple guides agree.",
+      "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
+      "sources": [
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://www.gtabase.com/pt/gta-6/mapa/?feature=safe&googsrc=ai-uk",
+        "https://macetesgta6.com.br/en/tip/gta-6-ocean-beach-royal-bay-marina-safe-codes/"
+      ],
+      "added": "2026-12-29"
     }
   ]
 }
