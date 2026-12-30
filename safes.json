@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -26,7 +26,8 @@
     "2026-12-26: Added recent corroboration for Palmer Fishing Warehouse's computer clue; retained disputed 1886/1887 codes.",
     "2026-12-27: Clarified Pelican Valley safe puzzle and separate boathouse keypad; added supporting sources. No new safes or code changes.",
     "2026-12-28: Flagged conflicting underwater safe codes and corroborated Carter Mining Boathouse random-code behavior. No new safes.",
-    "2026-12-29: Added Ocean Beach storage garage and 247 TitanVault; documented conflicting Royal Bay Marina reports without changing random classification."
+    "2026-12-29: Added Ocean Beach storage garage and 247 TitanVault; documented conflicting Royal Bay Marina reports without changing random classification.",
+    "2026-12-30: Corroborated Uncle Jack’s Liquor back-room code 7869; changed Random to Reported, not guaranteed fixed."
   ],
   "safes": [
     {
@@ -635,9 +636,9 @@
       "id": 35,
       "name": "Uncle Jack’s Liquor",
       "area": "Bayside",
-      "code": "",
-      "status": "Random",
-      "clue": "Bayside back-office safe, also called Stormy's safe: multiple guides report 7869 from Tyson Kowalski's message on the laptop. Use the current in-game clue if different; universal fixed status not established. GTA Playbook's 21 December guide explicitly reports this as an exception to randomized liquor-store codes; fixed status remains unverified independently.",
+      "code": "7869",
+      "status": "Reported",
+      "clue": "Bayside back-office safe, also called Stormy's safe: multiple guides report 7869 from Tyson Kowalski's message on the laptop. Use the current in-game clue if different; universal fixed status not established. GTA Playbook's 21 December guide explicitly reports this as an exception to randomized liquor-store codes; fixed status remains unverified independently. Update 2026-12-30: GTA6Activities reports matching codes in separate recorded runs; GTABase also lists Stormy's safe as fixed. Applies to the Bayside back-room safe only, not ordinary randomized liquor-store safes. Not independently tested by this project.",
       "x": -460,
       "y": 990,
       "coordinateSource": "https://gta6safecode.com/safe/uncle-jacks-liquor/",
@@ -651,7 +652,8 @@
         "https://gtami.com/en/guides/safe-codes/",
         "https://www.gtavl.com/news/gta-6-safe-codes/",
         "https://gtacity.gg/en/gta-6/map/stormy-safe-bayside",
-        "https://gtaplaybook.com/gta6/answers/safe-codes/"
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://www.gta6activities.com/safe-codes"
       ]
     },
     {
