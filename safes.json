@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -27,7 +27,8 @@
     "2026-12-27: Clarified Pelican Valley safe puzzle and separate boathouse keypad; added supporting sources. No new safes or code changes.",
     "2026-12-28: Flagged conflicting underwater safe codes and corroborated Carter Mining Boathouse random-code behavior. No new safes.",
     "2026-12-29: Added Ocean Beach storage garage and 247 TitanVault; documented conflicting Royal Bay Marina reports without changing random classification.",
-    "2026-12-30: Corroborated Uncle Jack’s Liquor back-room code 7869; changed Random to Reported, not guaranteed fixed."
+    "2026-12-30: Corroborated Uncle Jack’s Liquor back-room code 7869; changed Random to Reported, not guaranteed fixed.",
+    "2026-12-31: Added Hamlet Payline Loans as a separate reported-code entry (1046); retained generic payday loan random classification."
   ],
   "safes": [
     {
@@ -662,7 +663,7 @@
       "area": "Leonida",
       "code": "",
       "status": "Random",
-      "clue": "Find the current local clue. GTA Playbook reports a Hamlet branch named Payline Loans 247 with code 1046 as an exception; this generic entry remains variable pending independent confirmation.",
+      "clue": "Generic payday loan safes use local clues and may vary. Hamlet Payline Loans is separately listed as ID 70; its reported 1046 code is not universal.",
       "sources": [
         "https://gtaplaybook.com/gta6/answers/safe-codes/"
       ],
@@ -1121,6 +1122,21 @@
         "https://macetesgta6.com.br/en/tip/gta-6-ocean-beach-royal-bay-marina-safe-codes/"
       ],
       "added": "2026-12-29"
+    },
+    {
+      "id": 70,
+      "name": "Payline Loans — Hamlet",
+      "area": "Hamlet",
+      "code": "1046",
+      "status": "Reported",
+      "clue": "GTA6Smash lists 1046 as fixed; GTA Playbook also reports it. GTABase identifies the clue as highlighted digits above the computers. Check the local clue if the reported code fails; fixed behavior not independently tested.",
+      "source": "https://gta6smash.com/safe-codes/",
+      "sources": [
+        "https://gta6smash.com/safe-codes/",
+        "https://gtaplaybook.com/gta6/answers/safe-codes/",
+        "https://www.gtabase.com/gta-6/map/?feature=safe"
+      ],
+      "added": "2026-12-31"
     }
   ]
 }
