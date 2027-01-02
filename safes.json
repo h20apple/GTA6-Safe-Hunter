@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "history": [
     "Initial guide snapshot; reports not independently tested.",
     "2026-12-04: Added source links and improved clues for 12 existing entries; flagged Leonida Carrier Warehouse as disputed. No new safes added.",
@@ -29,7 +29,8 @@
     "2026-12-29: Added Ocean Beach storage garage and 247 TitanVault; documented conflicting Royal Bay Marina reports without changing random classification.",
     "2026-12-30: Corroborated Uncle Jack’s Liquor back-room code 7869; changed Random to Reported, not guaranteed fixed.",
     "2026-12-31: Added Hamlet Payline Loans as a separate reported-code entry (1046); retained generic payday loan random classification.",
-    "2027-01-01: Clarified Icegem encounter-specific code and local clue; retained Random classification."
+    "2027-01-01: Clarified Icegem encounter-specific code and local clue; retained Random classification.",
+    "2027-01-02: Added two reported Sunrise RV Park safes and clarified dock safe clue using VICE."
   ],
   "safes": [
     {
@@ -121,13 +122,14 @@
       "area": "Grassrivers",
       "code": "6769",
       "status": "Reported",
-      "clue": "Dockside warehouse at Cottonmouth Lake; check the notepad in the nearby Kingfishers shack east of the roundabout.",
+      "clue": "Dockside warehouse at Cottonmouth Lake; check the notepad in the nearby Kingfishers shack east of the roundabout. VICE (2027-01-01) places the code note in the main office and the large safe in the southern dock building; verify the note if 6769 fails.",
       "source": "https://gtaplaybook.com/gta6/answers/safe-codes/",
       "sources": [
         "https://gtaplaybook.com/gta6/answers/safe-codes/",
         "https://www.gtabase.com/gta-6/map/?feature=safe",
         "https://raiddex.com/en/gta-6/guides/safe-codes",
-        "https://gtami.com/en/guides/safe-codes/"
+        "https://gtami.com/en/guides/safe-codes/",
+        "https://www.vice.com/en/article/gta-6-sunrise-rv-park-key-valuables/"
       ],
       "x": -3477,
       "y": -4497,
@@ -1139,6 +1141,32 @@
         "https://www.gtabase.com/gta-6/map/?feature=safe"
       ],
       "added": "2026-12-31"
+    },
+    {
+      "id": 71,
+      "name": "Sunrise RV Park — main office safe",
+      "area": "Grassrivers",
+      "code": "",
+      "status": "Reported",
+      "clue": "Single-source report: small safe behind the reception desk in the main office; no combination required. Check the nearby note for the separate dock safe.",
+      "source": "https://www.vice.com/en/article/gta-6-sunrise-rv-park-key-valuables/",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-sunrise-rv-park-key-valuables/"
+      ],
+      "added": "2027-01-02"
+    },
+    {
+      "id": 72,
+      "name": "Sunrise RV Park — trailer bathroom safe",
+      "area": "Grassrivers",
+      "code": "",
+      "status": "Reported",
+      "clue": "Single-source report: small safe in the bathroom of the orange-and-white RV southwest of the main office. No combination reported.",
+      "source": "https://www.vice.com/en/article/gta-6-sunrise-rv-park-key-valuables/",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-sunrise-rv-park-key-valuables/"
+      ],
+      "added": "2027-01-02"
     }
   ]
 }
